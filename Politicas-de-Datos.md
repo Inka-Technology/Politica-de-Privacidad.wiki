@@ -12,7 +12,7 @@ Datos Guardados :
 
 Datos Eliminados : 
 
-- Los Chat - Conversaciones no se guardan en nuestros servidores, para mantener la privacidad del Usuario , solo se guardan en los equipos Móviles  
+- Los Chat - Conversaciones no se guardan en nuestros servidores, para mantener la Privacidad del Usuario , solo se guardan en los equipos Móviles  
 - Las Historias son eliminadas de nuestros servidores cada 24 horas  
  
 
