@@ -1,7 +1,7 @@
 
 ¿ QUE TIPO DE INFORMACIÓN RECOPILAMOS ? 
 
-Tratamos de Recopilar la menor cantidad información , para que tu cuenta sea segura 
+Tratamos de Recopilar la menor cantidad información , para mantener la privacidad del usuario 
 
 Datos Guardados : 
 
