@@ -1,0 +1,1 @@
+No Guardamos información de sus lista de compras , todos los datos se guardan en el dispositivo  
